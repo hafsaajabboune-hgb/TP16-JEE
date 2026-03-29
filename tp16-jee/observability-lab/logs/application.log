@@ -1,0 +1,1042 @@
+2026-03-29 18:35:39 [main] INFO  c.m.c.o.ObservabilityLabApplication - Starting ObservabilityLabApplication using Java 17.0.18 with PID 16796 (C:\Users\PC\Downloads\observability-lab\observability-lab\target\classes started by Hafsa in C:\Users\PC\Downloads\observability-lab)
+2026-03-29 18:35:39 [main] DEBUG c.m.c.o.ObservabilityLabApplication - Running with Spring Boot v3.2.5, Spring v6.1.6
+2026-03-29 18:35:39 [main] INFO  c.m.c.o.ObservabilityLabApplication - No active profile set, falling back to 1 default profile: "default"
+2026-03-29 18:35:41 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-03-29 18:35:41 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-03-29 18:35:41 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-03-29 18:35:41 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-03-29 18:35:41 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1740 ms
+2026-03-29 18:35:41 [main] INFO  c.m.c.o.service.WorkerService - Initialisation des metriques personnalisees
+2026-03-29 18:35:42 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 15 endpoint(s) beneath base path '/actuator'
+2026-03-29 18:35:42 [main] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+2026-03-29 18:35:42 [main] INFO  o.s.b.a.l.ConditionEvaluationReportLogger - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-03-29 18:35:42 [main] ERROR o.s.b.d.LoggingFailureAnalysisReporter - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8080 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8080 or configure this application to listen on another port.
+
+2026-03-29 18:36:14 [main] INFO  c.m.c.o.ObservabilityLabApplication - Starting ObservabilityLabApplication using Java 17.0.18 with PID 8848 (C:\Users\PC\Downloads\observability-lab\observability-lab\target\classes started by Hafsa in C:\Users\PC\Downloads\observability-lab)
+2026-03-29 18:36:14 [main] DEBUG c.m.c.o.ObservabilityLabApplication - Running with Spring Boot v3.2.5, Spring v6.1.6
+2026-03-29 18:36:14 [main] INFO  c.m.c.o.ObservabilityLabApplication - No active profile set, falling back to 1 default profile: "default"
+2026-03-29 18:36:16 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8084 (http)
+2026-03-29 18:36:16 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-03-29 18:36:16 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-03-29 18:36:16 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-03-29 18:36:16 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1610 ms
+2026-03-29 18:36:16 [main] INFO  c.m.c.o.service.WorkerService - Initialisation des metriques personnalisees
+2026-03-29 18:36:17 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 15 endpoint(s) beneath base path '/actuator'
+2026-03-29 18:36:17 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8084 (http) with context path ''
+2026-03-29 18:36:17 [main] INFO  c.m.c.o.ObservabilityLabApplication - Started ObservabilityLabApplication in 3.187 seconds (process running for 3.643)
+2026-03-29 18:37:01 [main] INFO  c.m.c.o.ObservabilityLabApplication - Starting ObservabilityLabApplication using Java 17.0.18 with PID 15464 (C:\Users\PC\Downloads\observability-lab\observability-lab\target\classes started by Hafsa in C:\Users\PC\Downloads\observability-lab)
+2026-03-29 18:37:01 [main] DEBUG c.m.c.o.ObservabilityLabApplication - Running with Spring Boot v3.2.5, Spring v6.1.6
+2026-03-29 18:37:01 [main] INFO  c.m.c.o.ObservabilityLabApplication - No active profile set, falling back to 1 default profile: "default"
+2026-03-29 18:37:02 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8084 (http)
+2026-03-29 18:37:02 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-03-29 18:37:02 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-03-29 18:37:03 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-03-29 18:37:03 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1603 ms
+2026-03-29 18:37:03 [main] INFO  c.m.c.o.service.WorkerService - Initialisation des metriques personnalisees
+2026-03-29 18:37:03 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 15 endpoint(s) beneath base path '/actuator'
+2026-03-29 18:37:03 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8084 (http) with context path ''
+2026-03-29 18:37:03 [main] INFO  c.m.c.o.ObservabilityLabApplication - Started ObservabilityLabApplication in 3.153 seconds (process running for 3.683)
+2026-03-29 18:37:08 [http-nio-8084-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-29 18:37:08 [http-nio-8084-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-03-29 18:37:08 [http-nio-8084-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2026-03-29 18:38:57 [http-nio-8084-exec-7] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 18:38:57 [http-nio-8084-exec-7] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 272 ms
+2026-03-29 18:38:57 [http-nio-8084-exec-7] INFO  c.m.c.o.service.WorkerService - Travail #1 termine avec succes
+2026-03-29 18:38:57 [http-nio-8084-exec-7] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 283 ms
+2026-03-29 20:20:59 [main] INFO  c.m.c.o.ObservabilityLabApplication - Starting ObservabilityLabApplication using Java 17.0.18 with PID 15976 (C:\Users\PC\Downloads\observability-lab\observability-lab\target\classes started by Hafsa in C:\Users\PC\Downloads\observability-lab)
+2026-03-29 20:20:59 [main] DEBUG c.m.c.o.ObservabilityLabApplication - Running with Spring Boot v3.2.5, Spring v6.1.6
+2026-03-29 20:20:59 [main] INFO  c.m.c.o.ObservabilityLabApplication - No active profile set, falling back to 1 default profile: "default"
+2026-03-29 20:21:01 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8084 (http)
+2026-03-29 20:21:01 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-03-29 20:21:01 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-03-29 20:21:01 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-03-29 20:21:01 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2208 ms
+2026-03-29 20:21:01 [main] INFO  c.m.c.o.service.WorkerService - Initialisation des metriques personnalisees
+2026-03-29 20:21:02 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 15 endpoint(s) beneath base path '/actuator'
+2026-03-29 20:21:02 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8084 (http) with context path ''
+2026-03-29 20:21:02 [main] INFO  c.m.c.o.ObservabilityLabApplication - Started ObservabilityLabApplication in 4.158 seconds (process running for 9.351)
+2026-03-29 20:23:17 [http-nio-8084-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-29 20:23:17 [http-nio-8084-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-03-29 20:23:17 [http-nio-8084-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 8 ms
+2026-03-29 20:29:14 [main] INFO  c.m.c.o.ObservabilityLabApplication - Starting ObservabilityLabApplication using Java 17.0.18 with PID 12428 (C:\Users\PC\Downloads\observability-lab\observability-lab\target\classes started by Hafsa in C:\Users\PC\Downloads\observability-lab)
+2026-03-29 20:29:14 [main] DEBUG c.m.c.o.ObservabilityLabApplication - Running with Spring Boot v3.2.5, Spring v6.1.6
+2026-03-29 20:29:14 [main] INFO  c.m.c.o.ObservabilityLabApplication - No active profile set, falling back to 1 default profile: "default"
+2026-03-29 20:29:16 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8084 (http)
+2026-03-29 20:29:16 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-03-29 20:29:16 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-03-29 20:29:16 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-03-29 20:29:16 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2192 ms
+2026-03-29 20:29:16 [main] INFO  c.m.c.o.service.WorkerService - Initialisation des metriques personnalisees
+2026-03-29 20:29:17 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 15 endpoint(s) beneath base path '/actuator'
+2026-03-29 20:29:17 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8084 (http) with context path ''
+2026-03-29 20:29:17 [main] INFO  c.m.c.o.ObservabilityLabApplication - Started ObservabilityLabApplication in 4.103 seconds (process running for 4.7)
+2026-03-29 20:29:20 [http-nio-8084-exec-2] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-29 20:29:20 [http-nio-8084-exec-2] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-03-29 20:29:20 [http-nio-8084-exec-2] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 0 ms
+2026-03-29 20:43:31 [main] INFO  c.m.c.o.ObservabilityLabApplication - Starting ObservabilityLabApplication using Java 17.0.18 with PID 4220 (C:\Users\PC\Downloads\observability-lab\observability-lab\target\classes started by Hafsa in C:\Users\PC\Downloads\observability-lab)
+2026-03-29 20:43:31 [main] DEBUG c.m.c.o.ObservabilityLabApplication - Running with Spring Boot v3.2.5, Spring v6.1.6
+2026-03-29 20:43:31 [main] INFO  c.m.c.o.ObservabilityLabApplication - No active profile set, falling back to 1 default profile: "default"
+2026-03-29 20:43:33 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8084 (http)
+2026-03-29 20:43:33 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-03-29 20:43:33 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-03-29 20:43:34 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-03-29 20:43:34 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1898 ms
+2026-03-29 20:43:34 [main] INFO  c.m.c.o.service.WorkerService - Initialisation des metriques personnalisees
+2026-03-29 20:43:34 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 15 endpoint(s) beneath base path '/actuator'
+2026-03-29 20:43:35 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8084 (http) with context path ''
+2026-03-29 20:43:35 [main] INFO  c.m.c.o.ObservabilityLabApplication - Started ObservabilityLabApplication in 3.944 seconds (process running for 4.564)
+2026-03-29 20:43:36 [http-nio-8084-exec-2] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-29 20:43:36 [http-nio-8084-exec-2] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-03-29 20:43:36 [http-nio-8084-exec-2] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 0 ms
+2026-03-29 21:35:29 [http-nio-8084-exec-9] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:35:29 [http-nio-8084-exec-9] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 580 ms
+2026-03-29 21:35:29 [http-nio-8084-exec-9] WARN  c.m.c.o.service.WorkerService - Erreur simulee dans le traitement
+2026-03-29 21:35:29 [http-nio-8084-exec-9] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 0 ms
+2026-03-29 21:35:52 [http-nio-8084-exec-2] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:35:52 [http-nio-8084-exec-2] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 269 ms
+2026-03-29 21:35:53 [http-nio-8084-exec-2] INFO  c.m.c.o.service.WorkerService - Travail #2 termine avec succes
+2026-03-29 21:35:53 [http-nio-8084-exec-2] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 275 ms
+2026-03-29 21:35:53 [http-nio-8084-exec-4] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:35:53 [http-nio-8084-exec-4] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 778 ms
+2026-03-29 21:35:54 [http-nio-8084-exec-7] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:35:54 [http-nio-8084-exec-7] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 623 ms
+2026-03-29 21:35:54 [http-nio-8084-exec-4] INFO  c.m.c.o.service.WorkerService - Travail #4 termine avec succes
+2026-03-29 21:35:54 [http-nio-8084-exec-4] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 781 ms
+2026-03-29 21:35:54 [http-nio-8084-exec-7] INFO  c.m.c.o.service.WorkerService - Travail #4 termine avec succes
+2026-03-29 21:35:54 [http-nio-8084-exec-7] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 625 ms
+2026-03-29 21:35:55 [http-nio-8084-exec-9] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:35:55 [http-nio-8084-exec-9] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 671 ms
+2026-03-29 21:35:55 [http-nio-8084-exec-5] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:35:55 [http-nio-8084-exec-5] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 516 ms
+2026-03-29 21:35:55 [http-nio-8084-exec-6] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:35:55 [http-nio-8084-exec-6] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 761 ms
+2026-03-29 21:35:55 [http-nio-8084-exec-9] INFO  c.m.c.o.service.WorkerService - Travail #7 termine avec succes
+2026-03-29 21:35:55 [http-nio-8084-exec-9] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 673 ms
+2026-03-29 21:35:55 [http-nio-8084-exec-5] INFO  c.m.c.o.service.WorkerService - Travail #7 termine avec succes
+2026-03-29 21:35:55 [http-nio-8084-exec-5] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 520 ms
+2026-03-29 21:35:55 [http-nio-8084-exec-3] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:35:55 [http-nio-8084-exec-3] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 585 ms
+2026-03-29 21:35:55 [http-nio-8084-exec-3] WARN  c.m.c.o.service.WorkerService - Erreur simulee dans le traitement
+2026-03-29 21:35:55 [http-nio-8084-exec-3] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 2 ms
+2026-03-29 21:35:56 [http-nio-8084-exec-8] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:35:56 [http-nio-8084-exec-8] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 352 ms
+2026-03-29 21:35:56 [http-nio-8084-exec-10] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:35:56 [http-nio-8084-exec-10] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 323 ms
+2026-03-29 21:35:56 [http-nio-8084-exec-2] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:35:56 [http-nio-8084-exec-2] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 527 ms
+2026-03-29 21:35:56 [http-nio-8084-exec-6] INFO  c.m.c.o.service.WorkerService - Travail #11 termine avec succes
+2026-03-29 21:35:56 [http-nio-8084-exec-6] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 764 ms
+2026-03-29 21:35:56 [http-nio-8084-exec-8] INFO  c.m.c.o.service.WorkerService - Travail #11 termine avec succes
+2026-03-29 21:35:56 [http-nio-8084-exec-8] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 354 ms
+2026-03-29 21:35:56 [http-nio-8084-exec-4] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:35:56 [http-nio-8084-exec-4] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 357 ms
+2026-03-29 21:35:56 [http-nio-8084-exec-10] INFO  c.m.c.o.service.WorkerService - Travail #12 termine avec succes
+2026-03-29 21:35:56 [http-nio-8084-exec-10] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 324 ms
+2026-03-29 21:35:56 [http-nio-8084-exec-7] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:35:56 [http-nio-8084-exec-7] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 714 ms
+2026-03-29 21:35:56 [http-nio-8084-exec-9] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:35:56 [http-nio-8084-exec-9] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 285 ms
+2026-03-29 21:35:56 [http-nio-8084-exec-4] INFO  c.m.c.o.service.WorkerService - Travail #14 termine avec succes
+2026-03-29 21:35:56 [http-nio-8084-exec-4] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 358 ms
+2026-03-29 21:35:56 [http-nio-8084-exec-2] INFO  c.m.c.o.service.WorkerService - Travail #14 termine avec succes
+2026-03-29 21:35:56 [http-nio-8084-exec-2] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 528 ms
+2026-03-29 21:35:56 [http-nio-8084-exec-5] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:35:56 [http-nio-8084-exec-5] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 238 ms
+2026-03-29 21:35:57 [http-nio-8084-exec-9] INFO  c.m.c.o.service.WorkerService - Travail #15 termine avec succes
+2026-03-29 21:35:57 [http-nio-8084-exec-9] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 286 ms
+2026-03-29 21:35:57 [http-nio-8084-exec-5] INFO  c.m.c.o.service.WorkerService - Travail #15 termine avec succes
+2026-03-29 21:35:57 [http-nio-8084-exec-5] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 240 ms
+2026-03-29 21:35:57 [http-nio-8084-exec-7] INFO  c.m.c.o.service.WorkerService - Travail #15 termine avec succes
+2026-03-29 21:35:57 [http-nio-8084-exec-7] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 715 ms
+2026-03-29 21:35:57 [http-nio-8084-exec-3] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:35:57 [http-nio-8084-exec-3] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 344 ms
+2026-03-29 21:35:57 [http-nio-8084-exec-1] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:35:57 [http-nio-8084-exec-1] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 430 ms
+2026-03-29 21:35:57 [http-nio-8084-exec-3] INFO  c.m.c.o.service.WorkerService - Travail #17 termine avec succes
+2026-03-29 21:35:57 [http-nio-8084-exec-3] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 346 ms
+2026-03-29 21:35:58 [http-nio-8084-exec-6] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:35:58 [http-nio-8084-exec-6] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 782 ms
+2026-03-29 21:35:58 [http-nio-8084-exec-8] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:35:58 [http-nio-8084-exec-8] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 345 ms
+2026-03-29 21:35:58 [http-nio-8084-exec-1] INFO  c.m.c.o.service.WorkerService - Travail #19 termine avec succes
+2026-03-29 21:35:58 [http-nio-8084-exec-1] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 431 ms
+2026-03-29 21:35:58 [http-nio-8084-exec-10] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:35:58 [http-nio-8084-exec-10] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 400 ms
+2026-03-29 21:35:58 [http-nio-8084-exec-10] WARN  c.m.c.o.service.WorkerService - Erreur simulee dans le traitement
+2026-03-29 21:35:58 [http-nio-8084-exec-10] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 1 ms
+2026-03-29 21:35:58 [http-nio-8084-exec-4] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:35:58 [http-nio-8084-exec-4] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 608 ms
+2026-03-29 21:35:58 [http-nio-8084-exec-8] INFO  c.m.c.o.service.WorkerService - Travail #21 termine avec succes
+2026-03-29 21:35:58 [http-nio-8084-exec-8] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 347 ms
+2026-03-29 21:35:58 [http-nio-8084-exec-2] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:35:58 [http-nio-8084-exec-2] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 710 ms
+2026-03-29 21:35:58 [http-nio-8084-exec-2] WARN  c.m.c.o.service.WorkerService - Erreur simulee dans le traitement
+2026-03-29 21:35:58 [http-nio-8084-exec-2] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 1 ms
+2026-03-29 21:35:58 [http-nio-8084-exec-6] INFO  c.m.c.o.service.WorkerService - Travail #22 termine avec succes
+2026-03-29 21:35:58 [http-nio-8084-exec-6] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 783 ms
+2026-03-29 21:35:58 [http-nio-8084-exec-9] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:35:58 [http-nio-8084-exec-9] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 773 ms
+2026-03-29 21:35:59 [http-nio-8084-exec-5] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:35:59 [http-nio-8084-exec-5] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 549 ms
+2026-03-29 21:35:59 [http-nio-8084-exec-4] INFO  c.m.c.o.service.WorkerService - Travail #24 termine avec succes
+2026-03-29 21:35:59 [http-nio-8084-exec-4] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 609 ms
+2026-03-29 21:35:59 [http-nio-8084-exec-7] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:35:59 [http-nio-8084-exec-7] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 656 ms
+2026-03-29 21:35:59 [http-nio-8084-exec-3] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:35:59 [http-nio-8084-exec-3] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 341 ms
+2026-03-29 21:35:59 [http-nio-8084-exec-5] INFO  c.m.c.o.service.WorkerService - Travail #26 termine avec succes
+2026-03-29 21:35:59 [http-nio-8084-exec-5] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 550 ms
+2026-03-29 21:35:59 [http-nio-8084-exec-1] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:35:59 [http-nio-8084-exec-1] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 363 ms
+2026-03-29 21:35:59 [http-nio-8084-exec-3] INFO  c.m.c.o.service.WorkerService - Travail #27 termine avec succes
+2026-03-29 21:35:59 [http-nio-8084-exec-3] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 341 ms
+2026-03-29 21:35:59 [http-nio-8084-exec-9] INFO  c.m.c.o.service.WorkerService - Travail #27 termine avec succes
+2026-03-29 21:35:59 [http-nio-8084-exec-9] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 775 ms
+2026-03-29 21:35:59 [http-nio-8084-exec-10] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:35:59 [http-nio-8084-exec-10] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 593 ms
+2026-03-29 21:35:59 [http-nio-8084-exec-7] INFO  c.m.c.o.service.WorkerService - Travail #28 termine avec succes
+2026-03-29 21:35:59 [http-nio-8084-exec-7] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 656 ms
+2026-03-29 21:35:59 [http-nio-8084-exec-1] INFO  c.m.c.o.service.WorkerService - Travail #28 termine avec succes
+2026-03-29 21:35:59 [http-nio-8084-exec-1] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 365 ms
+2026-03-29 21:35:59 [http-nio-8084-exec-8] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:35:59 [http-nio-8084-exec-8] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 445 ms
+2026-03-29 21:36:00 [http-nio-8084-exec-2] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:36:00 [http-nio-8084-exec-2] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 784 ms
+2026-03-29 21:36:00 [http-nio-8084-exec-10] INFO  c.m.c.o.service.WorkerService - Travail #30 termine avec succes
+2026-03-29 21:36:00 [http-nio-8084-exec-10] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 595 ms
+2026-03-29 21:36:00 [http-nio-8084-exec-8] INFO  c.m.c.o.service.WorkerService - Travail #30 termine avec succes
+2026-03-29 21:36:00 [http-nio-8084-exec-8] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 447 ms
+2026-03-29 21:36:00 [http-nio-8084-exec-6] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:36:00 [http-nio-8084-exec-6] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 532 ms
+2026-03-29 21:36:01 [http-nio-8084-exec-6] INFO  c.m.c.o.service.WorkerService - Travail #31 termine avec succes
+2026-03-29 21:36:01 [http-nio-8084-exec-6] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 533 ms
+2026-03-29 21:36:01 [http-nio-8084-exec-2] INFO  c.m.c.o.service.WorkerService - Travail #31 termine avec succes
+2026-03-29 21:36:01 [http-nio-8084-exec-2] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 786 ms
+2026-03-29 21:36:01 [http-nio-8084-exec-5] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:36:01 [http-nio-8084-exec-5] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 528 ms
+2026-03-29 21:36:02 [http-nio-8084-exec-3] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:36:02 [http-nio-8084-exec-3] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 731 ms
+2026-03-29 21:36:02 [http-nio-8084-exec-5] INFO  c.m.c.o.service.WorkerService - Travail #33 termine avec succes
+2026-03-29 21:36:02 [http-nio-8084-exec-5] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 530 ms
+2026-03-29 21:36:02 [http-nio-8084-exec-9] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:36:02 [http-nio-8084-exec-9] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 490 ms
+2026-03-29 21:36:02 [http-nio-8084-exec-3] INFO  c.m.c.o.service.WorkerService - Travail #34 termine avec succes
+2026-03-29 21:36:02 [http-nio-8084-exec-3] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 732 ms
+2026-03-29 21:36:02 [http-nio-8084-exec-7] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:36:02 [http-nio-8084-exec-7] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 467 ms
+2026-03-29 21:36:03 [http-nio-8084-exec-9] INFO  c.m.c.o.service.WorkerService - Travail #35 termine avec succes
+2026-03-29 21:36:03 [http-nio-8084-exec-9] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 491 ms
+2026-03-29 21:36:03 [http-nio-8084-exec-7] INFO  c.m.c.o.service.WorkerService - Travail #35 termine avec succes
+2026-03-29 21:36:03 [http-nio-8084-exec-7] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 469 ms
+2026-03-29 21:36:03 [http-nio-8084-exec-1] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:36:03 [http-nio-8084-exec-1] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 696 ms
+2026-03-29 21:36:04 [http-nio-8084-exec-10] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:36:04 [http-nio-8084-exec-10] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 406 ms
+2026-03-29 21:36:04 [http-nio-8084-exec-10] WARN  c.m.c.o.service.WorkerService - Erreur simulee dans le traitement
+2026-03-29 21:36:04 [http-nio-8084-exec-10] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 1 ms
+2026-03-29 21:36:04 [http-nio-8084-exec-1] INFO  c.m.c.o.service.WorkerService - Travail #37 termine avec succes
+2026-03-29 21:36:04 [http-nio-8084-exec-1] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 696 ms
+2026-03-29 21:36:04 [http-nio-8084-exec-8] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:36:04 [http-nio-8084-exec-8] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 763 ms
+2026-03-29 21:36:04 [http-nio-8084-exec-8] WARN  c.m.c.o.service.WorkerService - Erreur simulee dans le traitement
+2026-03-29 21:36:04 [http-nio-8084-exec-8] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 1 ms
+2026-03-29 21:36:05 [http-nio-8084-exec-6] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:36:05 [http-nio-8084-exec-6] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 294 ms
+2026-03-29 21:36:05 [http-nio-8084-exec-6] INFO  c.m.c.o.service.WorkerService - Travail #39 termine avec succes
+2026-03-29 21:36:05 [http-nio-8084-exec-6] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 295 ms
+2026-03-29 21:36:05 [http-nio-8084-exec-2] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:36:05 [http-nio-8084-exec-2] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 778 ms
+2026-03-29 21:36:05 [http-nio-8084-exec-4] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:36:05 [http-nio-8084-exec-4] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 740 ms
+2026-03-29 21:36:05 [http-nio-8084-exec-4] WARN  c.m.c.o.service.WorkerService - Erreur simulee dans le traitement
+2026-03-29 21:36:05 [http-nio-8084-exec-4] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 1 ms
+2026-03-29 21:36:05 [http-nio-8084-exec-5] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:36:05 [http-nio-8084-exec-5] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 532 ms
+2026-03-29 21:36:06 [http-nio-8084-exec-3] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:36:06 [http-nio-8084-exec-3] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 637 ms
+2026-03-29 21:36:06 [http-nio-8084-exec-2] INFO  c.m.c.o.service.WorkerService - Travail #43 termine avec succes
+2026-03-29 21:36:06 [http-nio-8084-exec-2] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 780 ms
+2026-03-29 21:36:06 [http-nio-8084-exec-7] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:36:06 [http-nio-8084-exec-7] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 758 ms
+2026-03-29 21:36:06 [http-nio-8084-exec-10] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:36:06 [http-nio-8084-exec-10] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 535 ms
+2026-03-29 21:36:06 [http-nio-8084-exec-5] INFO  c.m.c.o.service.WorkerService - Travail #45 termine avec succes
+2026-03-29 21:36:06 [http-nio-8084-exec-5] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 536 ms
+2026-03-29 21:36:06 [http-nio-8084-exec-1] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:36:06 [http-nio-8084-exec-1] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 769 ms
+2026-03-29 21:36:06 [http-nio-8084-exec-8] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:36:06 [http-nio-8084-exec-8] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 561 ms
+2026-03-29 21:36:06 [http-nio-8084-exec-3] INFO  c.m.c.o.service.WorkerService - Travail #47 termine avec succes
+2026-03-29 21:36:06 [http-nio-8084-exec-3] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 638 ms
+2026-03-29 21:36:06 [http-nio-8084-exec-6] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:36:06 [http-nio-8084-exec-6] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 594 ms
+2026-03-29 21:36:06 [http-nio-8084-exec-10] INFO  c.m.c.o.service.WorkerService - Travail #48 termine avec succes
+2026-03-29 21:36:06 [http-nio-8084-exec-10] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 536 ms
+2026-03-29 21:36:06 [http-nio-8084-exec-4] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:36:06 [http-nio-8084-exec-4] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 464 ms
+2026-03-29 21:36:06 [http-nio-8084-exec-7] INFO  c.m.c.o.service.WorkerService - Travail #49 termine avec succes
+2026-03-29 21:36:06 [http-nio-8084-exec-7] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 759 ms
+2026-03-29 21:36:07 [http-nio-8084-exec-2] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:36:07 [http-nio-8084-exec-2] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 357 ms
+2026-03-29 21:36:07 [http-nio-8084-exec-8] INFO  c.m.c.o.service.WorkerService - Travail #50 termine avec succes
+2026-03-29 21:36:07 [http-nio-8084-exec-8] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 563 ms
+2026-03-29 21:36:07 [http-nio-8084-exec-1] INFO  c.m.c.o.service.WorkerService - Travail #50 termine avec succes
+2026-03-29 21:36:07 [http-nio-8084-exec-1] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 771 ms
+2026-03-29 21:36:07 [http-nio-8084-exec-9] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:36:07 [http-nio-8084-exec-9] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 470 ms
+2026-03-29 21:36:07 [http-nio-8084-exec-4] INFO  c.m.c.o.service.WorkerService - Travail #51 termine avec succes
+2026-03-29 21:36:07 [http-nio-8084-exec-4] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 465 ms
+2026-03-29 21:36:07 [http-nio-8084-exec-6] INFO  c.m.c.o.service.WorkerService - Travail #51 termine avec succes
+2026-03-29 21:36:07 [http-nio-8084-exec-6] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 597 ms
+2026-03-29 21:36:07 [http-nio-8084-exec-5] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:36:07 [http-nio-8084-exec-5] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 724 ms
+2026-03-29 21:36:07 [http-nio-8084-exec-2] INFO  c.m.c.o.service.WorkerService - Travail #52 termine avec succes
+2026-03-29 21:36:07 [http-nio-8084-exec-2] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 357 ms
+2026-03-29 21:36:07 [http-nio-8084-exec-9] INFO  c.m.c.o.service.WorkerService - Travail #52 termine avec succes
+2026-03-29 21:36:07 [http-nio-8084-exec-9] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 471 ms
+2026-03-29 21:36:08 [http-nio-8084-exec-3] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:36:08 [http-nio-8084-exec-3] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 676 ms
+2026-03-29 21:36:08 [http-nio-8084-exec-3] WARN  c.m.c.o.service.WorkerService - Erreur simulee dans le traitement
+2026-03-29 21:36:08 [http-nio-8084-exec-3] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 1 ms
+2026-03-29 21:36:08 [http-nio-8084-exec-5] INFO  c.m.c.o.service.WorkerService - Travail #53 termine avec succes
+2026-03-29 21:36:08 [http-nio-8084-exec-5] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 725 ms
+2026-03-29 21:36:08 [http-nio-8084-exec-10] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:36:08 [http-nio-8084-exec-10] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 560 ms
+2026-03-29 21:36:08 [http-nio-8084-exec-7] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:36:08 [http-nio-8084-exec-7] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 353 ms
+2026-03-29 21:36:08 [http-nio-8084-exec-8] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:36:08 [http-nio-8084-exec-8] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 731 ms
+2026-03-29 21:36:08 [http-nio-8084-exec-1] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:36:08 [http-nio-8084-exec-1] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 443 ms
+2026-03-29 21:36:08 [http-nio-8084-exec-7] INFO  c.m.c.o.service.WorkerService - Travail #57 termine avec succes
+2026-03-29 21:36:08 [http-nio-8084-exec-7] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 354 ms
+2026-03-29 21:36:08 [http-nio-8084-exec-10] INFO  c.m.c.o.service.WorkerService - Travail #57 termine avec succes
+2026-03-29 21:36:08 [http-nio-8084-exec-10] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 574 ms
+2026-03-29 21:36:08 [http-nio-8084-exec-4] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:36:08 [http-nio-8084-exec-4] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 436 ms
+2026-03-29 21:36:08 [http-nio-8084-exec-6] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:36:08 [http-nio-8084-exec-6] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 769 ms
+2026-03-29 21:36:09 [http-nio-8084-exec-1] INFO  c.m.c.o.service.WorkerService - Travail #59 termine avec succes
+2026-03-29 21:36:09 [http-nio-8084-exec-1] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 443 ms
+2026-03-29 21:36:09 [http-nio-8084-exec-2] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:36:09 [http-nio-8084-exec-2] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 441 ms
+2026-03-29 21:36:09 [http-nio-8084-exec-8] INFO  c.m.c.o.service.WorkerService - Travail #60 termine avec succes
+2026-03-29 21:36:09 [http-nio-8084-exec-8] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 733 ms
+2026-03-29 21:36:09 [http-nio-8084-exec-4] INFO  c.m.c.o.service.WorkerService - Travail #60 termine avec succes
+2026-03-29 21:36:09 [http-nio-8084-exec-4] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 438 ms
+2026-03-29 21:36:09 [http-nio-8084-exec-9] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:36:09 [http-nio-8084-exec-9] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 635 ms
+2026-03-29 21:36:09 [http-nio-8084-exec-3] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:36:09 [http-nio-8084-exec-3] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 747 ms
+2026-03-29 21:36:09 [http-nio-8084-exec-2] INFO  c.m.c.o.service.WorkerService - Travail #62 termine avec succes
+2026-03-29 21:36:09 [http-nio-8084-exec-2] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 441 ms
+2026-03-29 21:36:09 [http-nio-8084-exec-5] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:36:09 [http-nio-8084-exec-5] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 265 ms
+2026-03-29 21:36:09 [http-nio-8084-exec-6] INFO  c.m.c.o.service.WorkerService - Travail #63 termine avec succes
+2026-03-29 21:36:09 [http-nio-8084-exec-6] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 770 ms
+2026-03-29 21:36:09 [http-nio-8084-exec-7] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:36:09 [http-nio-8084-exec-7] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 723 ms
+2026-03-29 21:36:09 [http-nio-8084-exec-5] INFO  c.m.c.o.service.WorkerService - Travail #64 termine avec succes
+2026-03-29 21:36:09 [http-nio-8084-exec-5] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 267 ms
+2026-03-29 21:36:09 [http-nio-8084-exec-9] INFO  c.m.c.o.service.WorkerService - Travail #64 termine avec succes
+2026-03-29 21:36:09 [http-nio-8084-exec-9] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 637 ms
+2026-03-29 21:36:09 [http-nio-8084-exec-10] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:36:09 [http-nio-8084-exec-10] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 409 ms
+2026-03-29 21:36:10 [http-nio-8084-exec-1] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:36:10 [http-nio-8084-exec-1] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 435 ms
+2026-03-29 21:36:10 [http-nio-8084-exec-3] INFO  c.m.c.o.service.WorkerService - Travail #66 termine avec succes
+2026-03-29 21:36:10 [http-nio-8084-exec-3] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 748 ms
+2026-03-29 21:36:10 [http-nio-8084-exec-8] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:36:10 [http-nio-8084-exec-8] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 676 ms
+2026-03-29 21:36:10 [http-nio-8084-exec-10] INFO  c.m.c.o.service.WorkerService - Travail #67 termine avec succes
+2026-03-29 21:36:10 [http-nio-8084-exec-10] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 409 ms
+2026-03-29 21:36:10 [http-nio-8084-exec-4] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:36:10 [http-nio-8084-exec-4] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 295 ms
+2026-03-29 21:36:10 [http-nio-8084-exec-7] INFO  c.m.c.o.service.WorkerService - Travail #68 termine avec succes
+2026-03-29 21:36:10 [http-nio-8084-exec-7] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 725 ms
+2026-03-29 21:36:10 [http-nio-8084-exec-1] INFO  c.m.c.o.service.WorkerService - Travail #68 termine avec succes
+2026-03-29 21:36:10 [http-nio-8084-exec-1] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 438 ms
+2026-03-29 21:36:10 [http-nio-8084-exec-2] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:36:10 [http-nio-8084-exec-2] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 728 ms
+2026-03-29 21:36:10 [http-nio-8084-exec-4] INFO  c.m.c.o.service.WorkerService - Travail #69 termine avec succes
+2026-03-29 21:36:10 [http-nio-8084-exec-4] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 296 ms
+2026-03-29 21:36:10 [http-nio-8084-exec-6] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:36:10 [http-nio-8084-exec-6] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 625 ms
+2026-03-29 21:36:10 [http-nio-8084-exec-5] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:36:10 [http-nio-8084-exec-5] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 496 ms
+2026-03-29 21:36:10 [http-nio-8084-exec-8] INFO  c.m.c.o.service.WorkerService - Travail #71 termine avec succes
+2026-03-29 21:36:10 [http-nio-8084-exec-8] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 680 ms
+2026-03-29 21:36:11 [http-nio-8084-exec-9] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:36:11 [http-nio-8084-exec-9] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 348 ms
+2026-03-29 21:36:11 [http-nio-8084-exec-10] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:36:11 [http-nio-8084-exec-10] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 630 ms
+2026-03-29 21:36:11 [http-nio-8084-exec-2] INFO  c.m.c.o.service.WorkerService - Travail #73 termine avec succes
+2026-03-29 21:36:11 [http-nio-8084-exec-2] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 730 ms
+2026-03-29 21:36:11 [http-nio-8084-exec-6] INFO  c.m.c.o.service.WorkerService - Travail #73 termine avec succes
+2026-03-29 21:36:11 [http-nio-8084-exec-6] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 626 ms
+2026-03-29 21:36:11 [http-nio-8084-exec-5] INFO  c.m.c.o.service.WorkerService - Travail #73 termine avec succes
+2026-03-29 21:36:11 [http-nio-8084-exec-5] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 499 ms
+2026-03-29 21:36:11 [http-nio-8084-exec-7] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:36:11 [http-nio-8084-exec-7] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 265 ms
+2026-03-29 21:36:11 [http-nio-8084-exec-9] INFO  c.m.c.o.service.WorkerService - Travail #74 termine avec succes
+2026-03-29 21:36:11 [http-nio-8084-exec-9] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 351 ms
+2026-03-29 21:36:11 [http-nio-8084-exec-1] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:36:11 [http-nio-8084-exec-1] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 579 ms
+2026-03-29 21:36:11 [http-nio-8084-exec-7] INFO  c.m.c.o.service.WorkerService - Travail #75 termine avec succes
+2026-03-29 21:36:11 [http-nio-8084-exec-7] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 267 ms
+2026-03-29 21:36:11 [http-nio-8084-exec-4] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:36:11 [http-nio-8084-exec-4] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 693 ms
+2026-03-29 21:36:11 [http-nio-8084-exec-10] INFO  c.m.c.o.service.WorkerService - Travail #76 termine avec succes
+2026-03-29 21:36:11 [http-nio-8084-exec-10] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 634 ms
+2026-03-29 21:36:11 [http-nio-8084-exec-8] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:36:11 [http-nio-8084-exec-8] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 694 ms
+2026-03-29 21:36:12 [http-nio-8084-exec-3] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:36:12 [http-nio-8084-exec-3] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 732 ms
+2026-03-29 21:36:12 [http-nio-8084-exec-3] WARN  c.m.c.o.service.WorkerService - Erreur simulee dans le traitement
+2026-03-29 21:36:12 [http-nio-8084-exec-3] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 0 ms
+2026-03-29 21:36:12 [http-nio-8084-exec-1] INFO  c.m.c.o.service.WorkerService - Travail #78 termine avec succes
+2026-03-29 21:36:12 [http-nio-8084-exec-1] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 581 ms
+2026-03-29 21:36:12 [http-nio-8084-exec-2] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:36:12 [http-nio-8084-exec-2] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 368 ms
+2026-03-29 21:36:12 [http-nio-8084-exec-2] WARN  c.m.c.o.service.WorkerService - Erreur simulee dans le traitement
+2026-03-29 21:36:12 [http-nio-8084-exec-2] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 0 ms
+2026-03-29 21:36:12 [http-nio-8084-exec-4] INFO  c.m.c.o.service.WorkerService - Travail #79 termine avec succes
+2026-03-29 21:36:12 [http-nio-8084-exec-4] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 695 ms
+2026-03-29 21:36:12 [http-nio-8084-exec-6] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:36:12 [http-nio-8084-exec-6] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 470 ms
+2026-03-29 21:36:12 [http-nio-8084-exec-8] INFO  c.m.c.o.service.WorkerService - Travail #80 termine avec succes
+2026-03-29 21:36:12 [http-nio-8084-exec-8] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 695 ms
+2026-03-29 21:36:12 [http-nio-8084-exec-5] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:36:12 [http-nio-8084-exec-5] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 265 ms
+2026-03-29 21:36:12 [http-nio-8084-exec-9] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:36:12 [http-nio-8084-exec-9] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 383 ms
+2026-03-29 21:36:12 [http-nio-8084-exec-5] INFO  c.m.c.o.service.WorkerService - Travail #82 termine avec succes
+2026-03-29 21:36:12 [http-nio-8084-exec-5] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 276 ms
+2026-03-29 21:36:12 [http-nio-8084-exec-6] INFO  c.m.c.o.service.WorkerService - Travail #82 termine avec succes
+2026-03-29 21:36:12 [http-nio-8084-exec-6] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 471 ms
+2026-03-29 21:36:12 [http-nio-8084-exec-7] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:36:12 [http-nio-8084-exec-7] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 459 ms
+2026-03-29 21:36:13 [http-nio-8084-exec-10] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:36:13 [http-nio-8084-exec-10] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 525 ms
+2026-03-29 21:36:13 [http-nio-8084-exec-9] INFO  c.m.c.o.service.WorkerService - Travail #84 termine avec succes
+2026-03-29 21:36:13 [http-nio-8084-exec-9] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 385 ms
+2026-03-29 21:36:13 [http-nio-8084-exec-3] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:36:13 [http-nio-8084-exec-3] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 747 ms
+2026-03-29 21:36:13 [http-nio-8084-exec-3] WARN  c.m.c.o.service.WorkerService - Erreur simulee dans le traitement
+2026-03-29 21:36:13 [http-nio-8084-exec-3] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 0 ms
+2026-03-29 21:36:13 [http-nio-8084-exec-7] INFO  c.m.c.o.service.WorkerService - Travail #85 termine avec succes
+2026-03-29 21:36:13 [http-nio-8084-exec-7] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 460 ms
+2026-03-29 21:36:13 [http-nio-8084-exec-1] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:36:13 [http-nio-8084-exec-1] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 794 ms
+2026-03-29 21:36:13 [http-nio-8084-exec-1] WARN  c.m.c.o.service.WorkerService - Erreur simulee dans le traitement
+2026-03-29 21:36:13 [http-nio-8084-exec-1] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 1 ms
+2026-03-29 21:36:13 [http-nio-8084-exec-2] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:36:13 [http-nio-8084-exec-2] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 712 ms
+2026-03-29 21:36:13 [http-nio-8084-exec-10] INFO  c.m.c.o.service.WorkerService - Travail #87 termine avec succes
+2026-03-29 21:36:13 [http-nio-8084-exec-10] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 527 ms
+2026-03-29 21:36:13 [http-nio-8084-exec-4] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:36:13 [http-nio-8084-exec-4] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 417 ms
+2026-03-29 21:36:13 [http-nio-8084-exec-4] WARN  c.m.c.o.service.WorkerService - Erreur simulee dans le traitement
+2026-03-29 21:36:13 [http-nio-8084-exec-4] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 1 ms
+2026-03-29 21:36:13 [http-nio-8084-exec-8] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:36:13 [http-nio-8084-exec-8] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 588 ms
+2026-03-29 21:36:14 [http-nio-8084-exec-5] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:36:14 [http-nio-8084-exec-5] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 518 ms
+2026-03-29 21:36:14 [http-nio-8084-exec-6] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:36:14 [http-nio-8084-exec-6] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 631 ms
+2026-03-29 21:36:14 [http-nio-8084-exec-6] WARN  c.m.c.o.service.WorkerService - Erreur simulee dans le traitement
+2026-03-29 21:36:14 [http-nio-8084-exec-6] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 0 ms
+2026-03-29 21:36:14 [http-nio-8084-exec-2] INFO  c.m.c.o.service.WorkerService - Travail #91 termine avec succes
+2026-03-29 21:36:14 [http-nio-8084-exec-2] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 713 ms
+2026-03-29 21:36:14 [http-nio-8084-exec-9] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:36:14 [http-nio-8084-exec-9] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 206 ms
+2026-03-29 21:36:14 [http-nio-8084-exec-8] INFO  c.m.c.o.service.WorkerService - Travail #92 termine avec succes
+2026-03-29 21:36:14 [http-nio-8084-exec-8] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 589 ms
+2026-03-29 21:36:14 [http-nio-8084-exec-5] INFO  c.m.c.o.service.WorkerService - Travail #92 termine avec succes
+2026-03-29 21:36:14 [http-nio-8084-exec-5] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 519 ms
+2026-03-29 21:36:14 [http-nio-8084-exec-9] INFO  c.m.c.o.service.WorkerService - Travail #92 termine avec succes
+2026-03-29 21:36:14 [http-nio-8084-exec-9] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 208 ms
+2026-03-29 21:36:54 [http-nio-8084-exec-5] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:36:54 [http-nio-8084-exec-5] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 211 ms
+2026-03-29 21:36:54 [http-nio-8084-exec-5] WARN  c.m.c.o.service.WorkerService - Erreur simulee dans le traitement
+2026-03-29 21:36:54 [http-nio-8084-exec-5] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 0 ms
+2026-03-29 21:36:55 [http-nio-8084-exec-9] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:36:55 [http-nio-8084-exec-9] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 614 ms
+2026-03-29 21:36:56 [http-nio-8084-exec-9] INFO  c.m.c.o.service.WorkerService - Travail #94 termine avec succes
+2026-03-29 21:36:56 [http-nio-8084-exec-9] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 618 ms
+2026-03-29 21:36:56 [http-nio-8084-exec-7] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:36:56 [http-nio-8084-exec-7] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 275 ms
+2026-03-29 21:36:56 [http-nio-8084-exec-7] INFO  c.m.c.o.service.WorkerService - Travail #95 termine avec succes
+2026-03-29 21:36:56 [http-nio-8084-exec-7] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 277 ms
+2026-03-29 21:36:56 [http-nio-8084-exec-1] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:36:56 [http-nio-8084-exec-1] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 567 ms
+2026-03-29 21:36:57 [http-nio-8084-exec-1] INFO  c.m.c.o.service.WorkerService - Travail #96 termine avec succes
+2026-03-29 21:36:57 [http-nio-8084-exec-1] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 567 ms
+2026-03-29 21:36:57 [http-nio-8084-exec-10] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:36:57 [http-nio-8084-exec-10] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 220 ms
+2026-03-29 21:36:57 [http-nio-8084-exec-10] INFO  c.m.c.o.service.WorkerService - Travail #97 termine avec succes
+2026-03-29 21:36:57 [http-nio-8084-exec-10] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 232 ms
+2026-03-29 21:36:57 [http-nio-8084-exec-4] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:36:57 [http-nio-8084-exec-4] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 382 ms
+2026-03-29 21:36:58 [http-nio-8084-exec-4] INFO  c.m.c.o.service.WorkerService - Travail #98 termine avec succes
+2026-03-29 21:36:58 [http-nio-8084-exec-4] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 382 ms
+2026-03-29 21:36:58 [http-nio-8084-exec-6] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:36:58 [http-nio-8084-exec-6] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 573 ms
+2026-03-29 21:36:58 [http-nio-8084-exec-6] WARN  c.m.c.o.service.WorkerService - Erreur simulee dans le traitement
+2026-03-29 21:36:58 [http-nio-8084-exec-6] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 1 ms
+2026-03-29 21:36:58 [http-nio-8084-exec-2] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:36:58 [http-nio-8084-exec-2] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 514 ms
+2026-03-29 21:36:58 [http-nio-8084-exec-2] INFO  c.m.c.o.service.WorkerService - Travail #100 termine avec succes
+2026-03-29 21:36:58 [http-nio-8084-exec-2] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 514 ms
+2026-03-29 21:37:00 [http-nio-8084-exec-8] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:00 [http-nio-8084-exec-8] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 747 ms
+2026-03-29 21:37:01 [http-nio-8084-exec-5] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:01 [http-nio-8084-exec-5] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 359 ms
+2026-03-29 21:37:01 [http-nio-8084-exec-8] INFO  c.m.c.o.service.WorkerService - Travail #102 termine avec succes
+2026-03-29 21:37:01 [http-nio-8084-exec-8] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 749 ms
+2026-03-29 21:37:01 [http-nio-8084-exec-5] INFO  c.m.c.o.service.WorkerService - Travail #102 termine avec succes
+2026-03-29 21:37:01 [http-nio-8084-exec-5] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 362 ms
+2026-03-29 21:37:01 [http-nio-8084-exec-9] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:01 [http-nio-8084-exec-9] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 525 ms
+2026-03-29 21:37:02 [http-nio-8084-exec-9] INFO  c.m.c.o.service.WorkerService - Travail #103 termine avec succes
+2026-03-29 21:37:02 [http-nio-8084-exec-9] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 527 ms
+2026-03-29 21:37:04 [http-nio-8084-exec-7] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:04 [http-nio-8084-exec-7] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 663 ms
+2026-03-29 21:37:04 [http-nio-8084-exec-7] INFO  c.m.c.o.service.WorkerService - Travail #104 termine avec succes
+2026-03-29 21:37:04 [http-nio-8084-exec-7] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 667 ms
+2026-03-29 21:37:04 [http-nio-8084-exec-1] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:04 [http-nio-8084-exec-1] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 591 ms
+2026-03-29 21:37:05 [http-nio-8084-exec-1] INFO  c.m.c.o.service.WorkerService - Travail #105 termine avec succes
+2026-03-29 21:37:05 [http-nio-8084-exec-1] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 594 ms
+2026-03-29 21:37:05 [http-nio-8084-exec-10] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:05 [http-nio-8084-exec-10] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 720 ms
+2026-03-29 21:37:06 [http-nio-8084-exec-6] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:06 [http-nio-8084-exec-6] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 321 ms
+2026-03-29 21:37:06 [http-nio-8084-exec-10] INFO  c.m.c.o.service.WorkerService - Travail #107 termine avec succes
+2026-03-29 21:37:06 [http-nio-8084-exec-10] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 728 ms
+2026-03-29 21:37:06 [http-nio-8084-exec-6] INFO  c.m.c.o.service.WorkerService - Travail #107 termine avec succes
+2026-03-29 21:37:06 [http-nio-8084-exec-6] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 329 ms
+2026-03-29 21:37:06 [http-nio-8084-exec-2] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:06 [http-nio-8084-exec-2] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 201 ms
+2026-03-29 21:37:06 [http-nio-8084-exec-2] INFO  c.m.c.o.service.WorkerService - Travail #108 termine avec succes
+2026-03-29 21:37:06 [http-nio-8084-exec-2] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 210 ms
+2026-03-29 21:37:07 [http-nio-8084-exec-3] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:07 [http-nio-8084-exec-3] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 583 ms
+2026-03-29 21:37:07 [http-nio-8084-exec-3] INFO  c.m.c.o.service.WorkerService - Travail #109 termine avec succes
+2026-03-29 21:37:07 [http-nio-8084-exec-3] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 584 ms
+2026-03-29 21:37:07 [http-nio-8084-exec-8] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:07 [http-nio-8084-exec-8] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 686 ms
+2026-03-29 21:37:08 [http-nio-8084-exec-8] INFO  c.m.c.o.service.WorkerService - Travail #110 termine avec succes
+2026-03-29 21:37:08 [http-nio-8084-exec-8] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 690 ms
+2026-03-29 21:37:08 [http-nio-8084-exec-5] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:08 [http-nio-8084-exec-5] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 236 ms
+2026-03-29 21:37:08 [http-nio-8084-exec-5] INFO  c.m.c.o.service.WorkerService - Travail #111 termine avec succes
+2026-03-29 21:37:08 [http-nio-8084-exec-5] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 237 ms
+2026-03-29 21:37:08 [http-nio-8084-exec-9] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:08 [http-nio-8084-exec-9] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 410 ms
+2026-03-29 21:37:09 [http-nio-8084-exec-9] INFO  c.m.c.o.service.WorkerService - Travail #112 termine avec succes
+2026-03-29 21:37:09 [http-nio-8084-exec-9] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 417 ms
+2026-03-29 21:37:09 [http-nio-8084-exec-7] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:09 [http-nio-8084-exec-7] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 279 ms
+2026-03-29 21:37:09 [http-nio-8084-exec-7] INFO  c.m.c.o.service.WorkerService - Travail #113 termine avec succes
+2026-03-29 21:37:09 [http-nio-8084-exec-7] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 286 ms
+2026-03-29 21:37:09 [http-nio-8084-exec-1] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:09 [http-nio-8084-exec-1] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 764 ms
+2026-03-29 21:37:10 [http-nio-8084-exec-1] INFO  c.m.c.o.service.WorkerService - Travail #114 termine avec succes
+2026-03-29 21:37:10 [http-nio-8084-exec-1] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 770 ms
+2026-03-29 21:37:10 [http-nio-8084-exec-10] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:10 [http-nio-8084-exec-10] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 320 ms
+2026-03-29 21:37:11 [http-nio-8084-exec-10] INFO  c.m.c.o.service.WorkerService - Travail #115 termine avec succes
+2026-03-29 21:37:11 [http-nio-8084-exec-10] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 323 ms
+2026-03-29 21:37:11 [http-nio-8084-exec-4] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:11 [http-nio-8084-exec-4] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 523 ms
+2026-03-29 21:37:11 [http-nio-8084-exec-4] INFO  c.m.c.o.service.WorkerService - Travail #116 termine avec succes
+2026-03-29 21:37:11 [http-nio-8084-exec-4] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 531 ms
+2026-03-29 21:37:13 [http-nio-8084-exec-2] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:13 [http-nio-8084-exec-2] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 252 ms
+2026-03-29 21:37:13 [http-nio-8084-exec-2] INFO  c.m.c.o.service.WorkerService - Travail #117 termine avec succes
+2026-03-29 21:37:13 [http-nio-8084-exec-2] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 253 ms
+2026-03-29 21:37:13 [http-nio-8084-exec-3] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:13 [http-nio-8084-exec-3] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 747 ms
+2026-03-29 21:37:14 [http-nio-8084-exec-8] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:14 [http-nio-8084-exec-8] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 515 ms
+2026-03-29 21:37:14 [http-nio-8084-exec-8] WARN  c.m.c.o.service.WorkerService - Erreur simulee dans le traitement
+2026-03-29 21:37:14 [http-nio-8084-exec-8] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 1 ms
+2026-03-29 21:37:14 [http-nio-8084-exec-3] INFO  c.m.c.o.service.WorkerService - Travail #119 termine avec succes
+2026-03-29 21:37:14 [http-nio-8084-exec-3] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 753 ms
+2026-03-29 21:37:14 [http-nio-8084-exec-5] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:14 [http-nio-8084-exec-5] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 697 ms
+2026-03-29 21:37:15 [http-nio-8084-exec-5] INFO  c.m.c.o.service.WorkerService - Travail #120 termine avec succes
+2026-03-29 21:37:15 [http-nio-8084-exec-5] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 698 ms
+2026-03-29 21:37:15 [http-nio-8084-exec-9] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:15 [http-nio-8084-exec-9] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 371 ms
+2026-03-29 21:37:15 [http-nio-8084-exec-9] INFO  c.m.c.o.service.WorkerService - Travail #121 termine avec succes
+2026-03-29 21:37:15 [http-nio-8084-exec-9] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 378 ms
+2026-03-29 21:37:15 [http-nio-8084-exec-7] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:15 [http-nio-8084-exec-7] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 475 ms
+2026-03-29 21:37:16 [http-nio-8084-exec-7] INFO  c.m.c.o.service.WorkerService - Travail #122 termine avec succes
+2026-03-29 21:37:16 [http-nio-8084-exec-7] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 482 ms
+2026-03-29 21:37:16 [http-nio-8084-exec-10] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:16 [http-nio-8084-exec-10] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 302 ms
+2026-03-29 21:37:16 [http-nio-8084-exec-10] INFO  c.m.c.o.service.WorkerService - Travail #123 termine avec succes
+2026-03-29 21:37:16 [http-nio-8084-exec-10] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 309 ms
+2026-03-29 21:37:16 [http-nio-8084-exec-6] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:16 [http-nio-8084-exec-6] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 784 ms
+2026-03-29 21:37:16 [http-nio-8084-exec-6] WARN  c.m.c.o.service.WorkerService - Erreur simulee dans le traitement
+2026-03-29 21:37:16 [http-nio-8084-exec-6] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 0 ms
+2026-03-29 21:37:17 [http-nio-8084-exec-4] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:17 [http-nio-8084-exec-4] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 238 ms
+2026-03-29 21:37:17 [http-nio-8084-exec-4] INFO  c.m.c.o.service.WorkerService - Travail #125 termine avec succes
+2026-03-29 21:37:17 [http-nio-8084-exec-4] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 247 ms
+2026-03-29 21:37:17 [http-nio-8084-exec-2] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:17 [http-nio-8084-exec-2] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 551 ms
+2026-03-29 21:37:17 [http-nio-8084-exec-2] INFO  c.m.c.o.service.WorkerService - Travail #126 termine avec succes
+2026-03-29 21:37:17 [http-nio-8084-exec-2] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 555 ms
+2026-03-29 21:37:18 [http-nio-8084-exec-8] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:18 [http-nio-8084-exec-8] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 640 ms
+2026-03-29 21:37:18 [http-nio-8084-exec-8] WARN  c.m.c.o.service.WorkerService - Erreur simulee dans le traitement
+2026-03-29 21:37:18 [http-nio-8084-exec-8] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 0 ms
+2026-03-29 21:37:18 [http-nio-8084-exec-3] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:18 [http-nio-8084-exec-3] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 268 ms
+2026-03-29 21:37:18 [http-nio-8084-exec-3] INFO  c.m.c.o.service.WorkerService - Travail #128 termine avec succes
+2026-03-29 21:37:18 [http-nio-8084-exec-3] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 270 ms
+2026-03-29 21:37:18 [http-nio-8084-exec-5] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:18 [http-nio-8084-exec-5] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 270 ms
+2026-03-29 21:37:18 [http-nio-8084-exec-5] INFO  c.m.c.o.service.WorkerService - Travail #129 termine avec succes
+2026-03-29 21:37:18 [http-nio-8084-exec-5] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 284 ms
+2026-03-29 21:37:19 [http-nio-8084-exec-9] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:19 [http-nio-8084-exec-9] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 381 ms
+2026-03-29 21:37:19 [http-nio-8084-exec-9] INFO  c.m.c.o.service.WorkerService - Travail #130 termine avec succes
+2026-03-29 21:37:19 [http-nio-8084-exec-9] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 384 ms
+2026-03-29 21:37:19 [http-nio-8084-exec-1] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:19 [http-nio-8084-exec-1] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 231 ms
+2026-03-29 21:37:19 [http-nio-8084-exec-1] INFO  c.m.c.o.service.WorkerService - Travail #131 termine avec succes
+2026-03-29 21:37:19 [http-nio-8084-exec-1] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 231 ms
+2026-03-29 21:37:19 [http-nio-8084-exec-7] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:19 [http-nio-8084-exec-7] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 459 ms
+2026-03-29 21:37:20 [http-nio-8084-exec-7] INFO  c.m.c.o.service.WorkerService - Travail #132 termine avec succes
+2026-03-29 21:37:20 [http-nio-8084-exec-7] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 468 ms
+2026-03-29 21:37:20 [http-nio-8084-exec-10] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:20 [http-nio-8084-exec-10] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 601 ms
+2026-03-29 21:37:21 [http-nio-8084-exec-10] INFO  c.m.c.o.service.WorkerService - Travail #133 termine avec succes
+2026-03-29 21:37:21 [http-nio-8084-exec-10] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 603 ms
+2026-03-29 21:37:21 [http-nio-8084-exec-6] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:21 [http-nio-8084-exec-6] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 491 ms
+2026-03-29 21:37:21 [http-nio-8084-exec-6] INFO  c.m.c.o.service.WorkerService - Travail #134 termine avec succes
+2026-03-29 21:37:21 [http-nio-8084-exec-6] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 491 ms
+2026-03-29 21:37:21 [http-nio-8084-exec-2] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:21 [http-nio-8084-exec-2] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 647 ms
+2026-03-29 21:37:22 [http-nio-8084-exec-2] INFO  c.m.c.o.service.WorkerService - Travail #135 termine avec succes
+2026-03-29 21:37:22 [http-nio-8084-exec-2] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 655 ms
+2026-03-29 21:37:22 [http-nio-8084-exec-8] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:22 [http-nio-8084-exec-8] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 284 ms
+2026-03-29 21:37:22 [http-nio-8084-exec-8] INFO  c.m.c.o.service.WorkerService - Travail #136 termine avec succes
+2026-03-29 21:37:22 [http-nio-8084-exec-8] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 285 ms
+2026-03-29 21:37:22 [http-nio-8084-exec-3] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:22 [http-nio-8084-exec-3] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 597 ms
+2026-03-29 21:37:23 [http-nio-8084-exec-3] INFO  c.m.c.o.service.WorkerService - Travail #137 termine avec succes
+2026-03-29 21:37:23 [http-nio-8084-exec-3] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 603 ms
+2026-03-29 21:37:23 [http-nio-8084-exec-5] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:23 [http-nio-8084-exec-5] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 347 ms
+2026-03-29 21:37:24 [http-nio-8084-exec-5] INFO  c.m.c.o.service.WorkerService - Travail #138 termine avec succes
+2026-03-29 21:37:24 [http-nio-8084-exec-5] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 349 ms
+2026-03-29 21:37:24 [http-nio-8084-exec-9] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:24 [http-nio-8084-exec-9] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 456 ms
+2026-03-29 21:37:24 [http-nio-8084-exec-9] INFO  c.m.c.o.service.WorkerService - Travail #139 termine avec succes
+2026-03-29 21:37:24 [http-nio-8084-exec-9] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 463 ms
+2026-03-29 21:37:24 [http-nio-8084-exec-1] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:24 [http-nio-8084-exec-1] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 793 ms
+2026-03-29 21:37:25 [http-nio-8084-exec-7] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:25 [http-nio-8084-exec-7] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 619 ms
+2026-03-29 21:37:25 [http-nio-8084-exec-1] INFO  c.m.c.o.service.WorkerService - Travail #141 termine avec succes
+2026-03-29 21:37:25 [http-nio-8084-exec-1] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 800 ms
+2026-03-29 21:37:26 [http-nio-8084-exec-7] INFO  c.m.c.o.service.WorkerService - Travail #141 termine avec succes
+2026-03-29 21:37:26 [http-nio-8084-exec-7] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 621 ms
+2026-03-29 21:37:26 [http-nio-8084-exec-4] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:26 [http-nio-8084-exec-4] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 647 ms
+2026-03-29 21:37:26 [http-nio-8084-exec-4] INFO  c.m.c.o.service.WorkerService - Travail #142 termine avec succes
+2026-03-29 21:37:26 [http-nio-8084-exec-4] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 648 ms
+2026-03-29 21:37:27 [http-nio-8084-exec-6] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:27 [http-nio-8084-exec-6] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 315 ms
+2026-03-29 21:37:27 [http-nio-8084-exec-6] INFO  c.m.c.o.service.WorkerService - Travail #143 termine avec succes
+2026-03-29 21:37:27 [http-nio-8084-exec-6] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 316 ms
+2026-03-29 21:37:27 [http-nio-8084-exec-2] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:27 [http-nio-8084-exec-2] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 728 ms
+2026-03-29 21:37:28 [http-nio-8084-exec-8] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:28 [http-nio-8084-exec-8] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 716 ms
+2026-03-29 21:37:28 [http-nio-8084-exec-2] INFO  c.m.c.o.service.WorkerService - Travail #145 termine avec succes
+2026-03-29 21:37:28 [http-nio-8084-exec-2] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 729 ms
+2026-03-29 21:37:29 [http-nio-8084-exec-3] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:29 [http-nio-8084-exec-3] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 212 ms
+2026-03-29 21:37:29 [http-nio-8084-exec-8] INFO  c.m.c.o.service.WorkerService - Travail #146 termine avec succes
+2026-03-29 21:37:29 [http-nio-8084-exec-8] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 717 ms
+2026-03-29 21:37:29 [http-nio-8084-exec-3] INFO  c.m.c.o.service.WorkerService - Travail #146 termine avec succes
+2026-03-29 21:37:29 [http-nio-8084-exec-3] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 213 ms
+2026-03-29 21:37:29 [http-nio-8084-exec-5] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:29 [http-nio-8084-exec-5] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 677 ms
+2026-03-29 21:37:30 [http-nio-8084-exec-5] INFO  c.m.c.o.service.WorkerService - Travail #147 termine avec succes
+2026-03-29 21:37:30 [http-nio-8084-exec-5] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 685 ms
+2026-03-29 21:37:30 [http-nio-8084-exec-9] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:30 [http-nio-8084-exec-9] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 726 ms
+2026-03-29 21:37:30 [http-nio-8084-exec-9] INFO  c.m.c.o.service.WorkerService - Travail #148 termine avec succes
+2026-03-29 21:37:30 [http-nio-8084-exec-9] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 733 ms
+2026-03-29 21:37:30 [http-nio-8084-exec-1] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:30 [http-nio-8084-exec-1] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 759 ms
+2026-03-29 21:37:30 [http-nio-8084-exec-1] WARN  c.m.c.o.service.WorkerService - Erreur simulee dans le traitement
+2026-03-29 21:37:30 [http-nio-8084-exec-1] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 0 ms
+2026-03-29 21:37:31 [http-nio-8084-exec-7] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:31 [http-nio-8084-exec-7] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 347 ms
+2026-03-29 21:37:31 [http-nio-8084-exec-7] INFO  c.m.c.o.service.WorkerService - Travail #150 termine avec succes
+2026-03-29 21:37:31 [http-nio-8084-exec-7] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 352 ms
+2026-03-29 21:37:31 [http-nio-8084-exec-4] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:31 [http-nio-8084-exec-4] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 603 ms
+2026-03-29 21:37:32 [http-nio-8084-exec-4] INFO  c.m.c.o.service.WorkerService - Travail #151 termine avec succes
+2026-03-29 21:37:32 [http-nio-8084-exec-4] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 604 ms
+2026-03-29 21:37:32 [http-nio-8084-exec-6] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:32 [http-nio-8084-exec-6] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 274 ms
+2026-03-29 21:37:32 [http-nio-8084-exec-6] INFO  c.m.c.o.service.WorkerService - Travail #152 termine avec succes
+2026-03-29 21:37:32 [http-nio-8084-exec-6] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 275 ms
+2026-03-29 21:37:32 [http-nio-8084-exec-2] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:32 [http-nio-8084-exec-2] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 472 ms
+2026-03-29 21:37:33 [http-nio-8084-exec-2] INFO  c.m.c.o.service.WorkerService - Travail #153 termine avec succes
+2026-03-29 21:37:33 [http-nio-8084-exec-2] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 475 ms
+2026-03-29 21:37:33 [http-nio-8084-exec-8] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:33 [http-nio-8084-exec-8] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 691 ms
+2026-03-29 21:37:33 [http-nio-8084-exec-8] WARN  c.m.c.o.service.WorkerService - Erreur simulee dans le traitement
+2026-03-29 21:37:33 [http-nio-8084-exec-8] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 0 ms
+2026-03-29 21:37:33 [http-nio-8084-exec-3] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:33 [http-nio-8084-exec-3] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 388 ms
+2026-03-29 21:37:33 [http-nio-8084-exec-3] INFO  c.m.c.o.service.WorkerService - Travail #155 termine avec succes
+2026-03-29 21:37:33 [http-nio-8084-exec-3] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 392 ms
+2026-03-29 21:37:33 [http-nio-8084-exec-5] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:33 [http-nio-8084-exec-5] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 296 ms
+2026-03-29 21:37:34 [http-nio-8084-exec-5] INFO  c.m.c.o.service.WorkerService - Travail #156 termine avec succes
+2026-03-29 21:37:34 [http-nio-8084-exec-5] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 297 ms
+2026-03-29 21:37:34 [http-nio-8084-exec-9] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:34 [http-nio-8084-exec-9] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 306 ms
+2026-03-29 21:37:34 [http-nio-8084-exec-9] INFO  c.m.c.o.service.WorkerService - Travail #157 termine avec succes
+2026-03-29 21:37:34 [http-nio-8084-exec-9] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 310 ms
+2026-03-29 21:37:34 [http-nio-8084-exec-1] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:34 [http-nio-8084-exec-1] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 312 ms
+2026-03-29 21:37:34 [http-nio-8084-exec-1] INFO  c.m.c.o.service.WorkerService - Travail #158 termine avec succes
+2026-03-29 21:37:34 [http-nio-8084-exec-1] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 320 ms
+2026-03-29 21:37:35 [http-nio-8084-exec-10] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:35 [http-nio-8084-exec-10] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 666 ms
+2026-03-29 21:37:35 [http-nio-8084-exec-10] INFO  c.m.c.o.service.WorkerService - Travail #159 termine avec succes
+2026-03-29 21:37:35 [http-nio-8084-exec-10] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 666 ms
+2026-03-29 21:37:35 [http-nio-8084-exec-7] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:35 [http-nio-8084-exec-7] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 410 ms
+2026-03-29 21:37:36 [http-nio-8084-exec-7] INFO  c.m.c.o.service.WorkerService - Travail #160 termine avec succes
+2026-03-29 21:37:36 [http-nio-8084-exec-7] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 421 ms
+2026-03-29 21:37:36 [http-nio-8084-exec-6] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:36 [http-nio-8084-exec-6] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 502 ms
+2026-03-29 21:37:36 [http-nio-8084-exec-6] INFO  c.m.c.o.service.WorkerService - Travail #161 termine avec succes
+2026-03-29 21:37:36 [http-nio-8084-exec-6] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 511 ms
+2026-03-29 21:37:38 [http-nio-8084-exec-2] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:38 [http-nio-8084-exec-2] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 639 ms
+2026-03-29 21:37:39 [http-nio-8084-exec-2] INFO  c.m.c.o.service.WorkerService - Travail #162 termine avec succes
+2026-03-29 21:37:39 [http-nio-8084-exec-2] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 642 ms
+2026-03-29 21:37:39 [http-nio-8084-exec-8] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:39 [http-nio-8084-exec-8] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 672 ms
+2026-03-29 21:37:39 [http-nio-8084-exec-8] INFO  c.m.c.o.service.WorkerService - Travail #163 termine avec succes
+2026-03-29 21:37:39 [http-nio-8084-exec-8] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 679 ms
+2026-03-29 21:37:39 [http-nio-8084-exec-3] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:39 [http-nio-8084-exec-3] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 392 ms
+2026-03-29 21:37:40 [http-nio-8084-exec-3] INFO  c.m.c.o.service.WorkerService - Travail #164 termine avec succes
+2026-03-29 21:37:40 [http-nio-8084-exec-3] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 401 ms
+2026-03-29 21:37:40 [http-nio-8084-exec-5] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:40 [http-nio-8084-exec-5] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 513 ms
+2026-03-29 21:37:41 [http-nio-8084-exec-5] INFO  c.m.c.o.service.WorkerService - Travail #165 termine avec succes
+2026-03-29 21:37:41 [http-nio-8084-exec-5] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 515 ms
+2026-03-29 21:37:41 [http-nio-8084-exec-1] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:41 [http-nio-8084-exec-1] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 471 ms
+2026-03-29 21:37:41 [http-nio-8084-exec-1] INFO  c.m.c.o.service.WorkerService - Travail #166 termine avec succes
+2026-03-29 21:37:41 [http-nio-8084-exec-1] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 476 ms
+2026-03-29 21:37:41 [http-nio-8084-exec-10] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:41 [http-nio-8084-exec-10] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 572 ms
+2026-03-29 21:37:42 [http-nio-8084-exec-10] INFO  c.m.c.o.service.WorkerService - Travail #167 termine avec succes
+2026-03-29 21:37:42 [http-nio-8084-exec-10] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 579 ms
+2026-03-29 21:37:42 [http-nio-8084-exec-7] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:42 [http-nio-8084-exec-7] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 561 ms
+2026-03-29 21:37:43 [http-nio-8084-exec-7] INFO  c.m.c.o.service.WorkerService - Travail #168 termine avec succes
+2026-03-29 21:37:43 [http-nio-8084-exec-7] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 563 ms
+2026-03-29 21:37:43 [http-nio-8084-exec-4] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:43 [http-nio-8084-exec-4] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 793 ms
+2026-03-29 21:37:44 [http-nio-8084-exec-6] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:44 [http-nio-8084-exec-6] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 336 ms
+2026-03-29 21:37:44 [http-nio-8084-exec-4] INFO  c.m.c.o.service.WorkerService - Travail #170 termine avec succes
+2026-03-29 21:37:44 [http-nio-8084-exec-4] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 794 ms
+2026-03-29 21:37:44 [http-nio-8084-exec-6] INFO  c.m.c.o.service.WorkerService - Travail #170 termine avec succes
+2026-03-29 21:37:44 [http-nio-8084-exec-6] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 338 ms
+2026-03-29 21:37:44 [http-nio-8084-exec-2] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:44 [http-nio-8084-exec-2] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 286 ms
+2026-03-29 21:37:44 [http-nio-8084-exec-2] INFO  c.m.c.o.service.WorkerService - Travail #171 termine avec succes
+2026-03-29 21:37:44 [http-nio-8084-exec-2] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 292 ms
+2026-03-29 21:37:44 [http-nio-8084-exec-8] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:44 [http-nio-8084-exec-8] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 223 ms
+2026-03-29 21:37:45 [http-nio-8084-exec-8] INFO  c.m.c.o.service.WorkerService - Travail #172 termine avec succes
+2026-03-29 21:37:45 [http-nio-8084-exec-8] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 232 ms
+2026-03-29 21:37:45 [http-nio-8084-exec-3] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:45 [http-nio-8084-exec-3] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 480 ms
+2026-03-29 21:37:45 [http-nio-8084-exec-3] INFO  c.m.c.o.service.WorkerService - Travail #173 termine avec succes
+2026-03-29 21:37:45 [http-nio-8084-exec-3] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 489 ms
+2026-03-29 21:37:46 [http-nio-8084-exec-9] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:46 [http-nio-8084-exec-9] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 599 ms
+2026-03-29 21:37:46 [http-nio-8084-exec-9] INFO  c.m.c.o.service.WorkerService - Travail #174 termine avec succes
+2026-03-29 21:37:46 [http-nio-8084-exec-9] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 600 ms
+2026-03-29 21:37:47 [http-nio-8084-exec-1] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:47 [http-nio-8084-exec-1] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 607 ms
+2026-03-29 21:37:47 [http-nio-8084-exec-1] INFO  c.m.c.o.service.WorkerService - Travail #175 termine avec succes
+2026-03-29 21:37:47 [http-nio-8084-exec-1] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 610 ms
+2026-03-29 21:37:47 [http-nio-8084-exec-10] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:47 [http-nio-8084-exec-10] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 271 ms
+2026-03-29 21:37:48 [http-nio-8084-exec-10] INFO  c.m.c.o.service.WorkerService - Travail #176 termine avec succes
+2026-03-29 21:37:48 [http-nio-8084-exec-10] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 278 ms
+2026-03-29 21:37:48 [http-nio-8084-exec-7] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:48 [http-nio-8084-exec-7] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 735 ms
+2026-03-29 21:37:49 [http-nio-8084-exec-7] INFO  c.m.c.o.service.WorkerService - Travail #177 termine avec succes
+2026-03-29 21:37:49 [http-nio-8084-exec-7] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 741 ms
+2026-03-29 21:37:49 [http-nio-8084-exec-4] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:49 [http-nio-8084-exec-4] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 352 ms
+2026-03-29 21:37:49 [http-nio-8084-exec-4] INFO  c.m.c.o.service.WorkerService - Travail #178 termine avec succes
+2026-03-29 21:37:49 [http-nio-8084-exec-4] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 361 ms
+2026-03-29 21:37:49 [http-nio-8084-exec-6] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:49 [http-nio-8084-exec-6] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 571 ms
+2026-03-29 21:37:49 [http-nio-8084-exec-6] WARN  c.m.c.o.service.WorkerService - Erreur simulee dans le traitement
+2026-03-29 21:37:49 [http-nio-8084-exec-6] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 0 ms
+2026-03-29 21:37:49 [http-nio-8084-exec-2] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:49 [http-nio-8084-exec-2] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 694 ms
+2026-03-29 21:37:50 [http-nio-8084-exec-2] INFO  c.m.c.o.service.WorkerService - Travail #180 termine avec succes
+2026-03-29 21:37:50 [http-nio-8084-exec-2] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 701 ms
+2026-03-29 21:37:50 [http-nio-8084-exec-8] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:50 [http-nio-8084-exec-8] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 452 ms
+2026-03-29 21:37:50 [http-nio-8084-exec-8] INFO  c.m.c.o.service.WorkerService - Travail #181 termine avec succes
+2026-03-29 21:37:50 [http-nio-8084-exec-8] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 454 ms
+2026-03-29 21:37:51 [http-nio-8084-exec-3] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:51 [http-nio-8084-exec-3] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 778 ms
+2026-03-29 21:37:51 [http-nio-8084-exec-9] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:51 [http-nio-8084-exec-9] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 503 ms
+2026-03-29 21:37:51 [http-nio-8084-exec-3] INFO  c.m.c.o.service.WorkerService - Travail #183 termine avec succes
+2026-03-29 21:37:51 [http-nio-8084-exec-3] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 784 ms
+2026-03-29 21:37:52 [http-nio-8084-exec-9] INFO  c.m.c.o.service.WorkerService - Travail #183 termine avec succes
+2026-03-29 21:37:52 [http-nio-8084-exec-9] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 506 ms
+2026-03-29 21:37:52 [http-nio-8084-exec-1] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:52 [http-nio-8084-exec-1] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 540 ms
+2026-03-29 21:37:53 [http-nio-8084-exec-1] INFO  c.m.c.o.service.WorkerService - Travail #184 termine avec succes
+2026-03-29 21:37:53 [http-nio-8084-exec-1] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 557 ms
+2026-03-29 21:37:53 [http-nio-8084-exec-10] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:53 [http-nio-8084-exec-10] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 556 ms
+2026-03-29 21:37:53 [http-nio-8084-exec-10] INFO  c.m.c.o.service.WorkerService - Travail #185 termine avec succes
+2026-03-29 21:37:53 [http-nio-8084-exec-10] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 564 ms
+2026-03-29 21:37:53 [http-nio-8084-exec-7] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:53 [http-nio-8084-exec-7] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 742 ms
+2026-03-29 21:37:54 [http-nio-8084-exec-4] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:37:54 [http-nio-8084-exec-4] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 634 ms
+2026-03-29 21:37:54 [http-nio-8084-exec-7] INFO  c.m.c.o.service.WorkerService - Travail #187 termine avec succes
+2026-03-29 21:37:54 [http-nio-8084-exec-7] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 744 ms
+2026-03-29 21:37:55 [http-nio-8084-exec-4] INFO  c.m.c.o.service.WorkerService - Travail #187 termine avec succes
+2026-03-29 21:37:55 [http-nio-8084-exec-4] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 635 ms
+2026-03-29 21:38:15 [http-nio-8084-exec-3] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:38:15 [http-nio-8084-exec-3] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 220 ms
+2026-03-29 21:38:16 [http-nio-8084-exec-9] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:38:16 [http-nio-8084-exec-9] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 633 ms
+2026-03-29 21:38:16 [http-nio-8084-exec-3] INFO  c.m.c.o.service.WorkerService - Travail #189 termine avec succes
+2026-03-29 21:38:16 [http-nio-8084-exec-3] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 221 ms
+2026-03-29 21:38:16 [http-nio-8084-exec-1] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:38:16 [http-nio-8084-exec-1] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 552 ms
+2026-03-29 21:38:16 [http-nio-8084-exec-1] WARN  c.m.c.o.service.WorkerService - Erreur simulee dans le traitement
+2026-03-29 21:38:16 [http-nio-8084-exec-1] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 1 ms
+2026-03-29 21:38:16 [http-nio-8084-exec-7] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:38:16 [http-nio-8084-exec-7] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 399 ms
+2026-03-29 21:38:16 [http-nio-8084-exec-4] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:38:16 [http-nio-8084-exec-4] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 626 ms
+2026-03-29 21:38:16 [http-nio-8084-exec-6] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:38:16 [http-nio-8084-exec-6] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 708 ms
+2026-03-29 21:38:16 [http-nio-8084-exec-6] WARN  c.m.c.o.service.WorkerService - Erreur simulee dans le traitement
+2026-03-29 21:38:16 [http-nio-8084-exec-6] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 0 ms
+2026-03-29 21:38:16 [http-nio-8084-exec-9] INFO  c.m.c.o.service.WorkerService - Travail #193 termine avec succes
+2026-03-29 21:38:16 [http-nio-8084-exec-9] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 647 ms
+2026-03-29 21:38:16 [http-nio-8084-exec-7] INFO  c.m.c.o.service.WorkerService - Travail #193 termine avec succes
+2026-03-29 21:38:16 [http-nio-8084-exec-7] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 399 ms
+2026-03-29 21:38:16 [http-nio-8084-exec-2] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:38:16 [http-nio-8084-exec-2] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 460 ms
+2026-03-29 21:38:16 [http-nio-8084-exec-8] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:38:16 [http-nio-8084-exec-8] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 729 ms
+2026-03-29 21:38:17 [http-nio-8084-exec-4] INFO  c.m.c.o.service.WorkerService - Travail #195 termine avec succes
+2026-03-29 21:38:17 [http-nio-8084-exec-4] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 627 ms
+2026-03-29 21:38:17 [http-nio-8084-exec-5] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:38:17 [http-nio-8084-exec-5] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 379 ms
+2026-03-29 21:38:17 [http-nio-8084-exec-2] INFO  c.m.c.o.service.WorkerService - Travail #196 termine avec succes
+2026-03-29 21:38:17 [http-nio-8084-exec-2] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 463 ms
+2026-03-29 21:38:17 [http-nio-8084-exec-3] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:38:17 [http-nio-8084-exec-3] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 619 ms
+2026-03-29 21:38:17 [http-nio-8084-exec-5] INFO  c.m.c.o.service.WorkerService - Travail #197 termine avec succes
+2026-03-29 21:38:17 [http-nio-8084-exec-5] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 382 ms
+2026-03-29 21:38:17 [http-nio-8084-exec-8] INFO  c.m.c.o.service.WorkerService - Travail #197 termine avec succes
+2026-03-29 21:38:17 [http-nio-8084-exec-8] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 731 ms
+2026-03-29 21:38:17 [http-nio-8084-exec-1] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:38:17 [http-nio-8084-exec-1] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 641 ms
+2026-03-29 21:38:17 [http-nio-8084-exec-10] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:38:17 [http-nio-8084-exec-10] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 654 ms
+2026-03-29 21:38:17 [http-nio-8084-exec-3] INFO  c.m.c.o.service.WorkerService - Travail #199 termine avec succes
+2026-03-29 21:38:17 [http-nio-8084-exec-3] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 620 ms
+2026-03-29 21:38:18 [http-nio-8084-exec-6] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:38:18 [http-nio-8084-exec-6] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 440 ms
+2026-03-29 21:38:18 [http-nio-8084-exec-1] INFO  c.m.c.o.service.WorkerService - Travail #200 termine avec succes
+2026-03-29 21:38:18 [http-nio-8084-exec-1] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 644 ms
+2026-03-29 21:38:18 [http-nio-8084-exec-6] INFO  c.m.c.o.service.WorkerService - Travail #200 termine avec succes
+2026-03-29 21:38:18 [http-nio-8084-exec-6] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 441 ms
+2026-03-29 21:38:18 [http-nio-8084-exec-10] INFO  c.m.c.o.service.WorkerService - Travail #200 termine avec succes
+2026-03-29 21:38:18 [http-nio-8084-exec-10] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 655 ms
+2026-03-29 21:50:26 [main] INFO  c.m.c.o.ObservabilityLabApplication - Starting ObservabilityLabApplication using Java 17.0.18 with PID 16728 (C:\Users\PC\Downloads\observability-lab\observability-lab\target\classes started by Hafsa in C:\Users\PC\Downloads\observability-lab)
+2026-03-29 21:50:26 [main] DEBUG c.m.c.o.ObservabilityLabApplication - Running with Spring Boot v3.2.5, Spring v6.1.6
+2026-03-29 21:50:26 [main] INFO  c.m.c.o.ObservabilityLabApplication - No active profile set, falling back to 1 default profile: "default"
+2026-03-29 21:50:28 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8084 (http)
+2026-03-29 21:50:28 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-03-29 21:50:28 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-03-29 21:50:28 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-03-29 21:50:28 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1908 ms
+2026-03-29 21:50:29 [main] INFO  c.m.c.o.service.WorkerService - Initialisation des metriques personnalisees
+2026-03-29 21:50:29 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint(s) beneath base path '/actuator'
+2026-03-29 21:50:29 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8084 (http) with context path ''
+2026-03-29 21:50:29 [main] INFO  c.m.c.o.ObservabilityLabApplication - Started ObservabilityLabApplication in 3.669 seconds (process running for 4.326)
+2026-03-29 21:50:31 [http-nio-8084-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-29 21:50:31 [http-nio-8084-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-03-29 21:50:31 [http-nio-8084-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 0 ms
+2026-03-29 21:56:40 [http-nio-8084-exec-8] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:56:40 [http-nio-8084-exec-8] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 310 ms
+2026-03-29 21:56:41 [http-nio-8084-exec-8] INFO  c.m.c.o.service.WorkerService - Travail #1 termine avec succes
+2026-03-29 21:56:41 [http-nio-8084-exec-8] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 319 ms
+2026-03-29 21:56:41 [http-nio-8084-exec-3] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:56:41 [http-nio-8084-exec-3] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 485 ms
+2026-03-29 21:56:41 [http-nio-8084-exec-3] INFO  c.m.c.o.service.WorkerService - Travail #2 termine avec succes
+2026-03-29 21:56:41 [http-nio-8084-exec-3] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 488 ms
+2026-03-29 21:56:43 [http-nio-8084-exec-1] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:56:43 [http-nio-8084-exec-1] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 602 ms
+2026-03-29 21:56:43 [http-nio-8084-exec-1] WARN  c.m.c.o.service.WorkerService - Erreur simulee dans le traitement
+2026-03-29 21:56:43 [http-nio-8084-exec-1] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 2 ms
+2026-03-29 21:56:43 [http-nio-8084-exec-6] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:56:43 [http-nio-8084-exec-6] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 678 ms
+2026-03-29 21:56:44 [http-nio-8084-exec-6] INFO  c.m.c.o.service.WorkerService - Travail #4 termine avec succes
+2026-03-29 21:56:44 [http-nio-8084-exec-6] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 680 ms
+2026-03-29 21:56:44 [http-nio-8084-exec-10] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:56:44 [http-nio-8084-exec-10] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 797 ms
+2026-03-29 21:56:44 [http-nio-8084-exec-5] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:56:44 [http-nio-8084-exec-5] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 256 ms
+2026-03-29 21:56:44 [http-nio-8084-exec-4] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:56:44 [http-nio-8084-exec-4] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 571 ms
+2026-03-29 21:56:44 [http-nio-8084-exec-5] INFO  c.m.c.o.service.WorkerService - Travail #7 termine avec succes
+2026-03-29 21:56:44 [http-nio-8084-exec-5] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 258 ms
+2026-03-29 21:56:45 [http-nio-8084-exec-7] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:56:45 [http-nio-8084-exec-7] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 533 ms
+2026-03-29 21:56:45 [http-nio-8084-exec-2] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:56:45 [http-nio-8084-exec-2] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 768 ms
+2026-03-29 21:56:45 [http-nio-8084-exec-8] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:56:45 [http-nio-8084-exec-8] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 346 ms
+2026-03-29 21:56:45 [http-nio-8084-exec-10] INFO  c.m.c.o.service.WorkerService - Travail #10 termine avec succes
+2026-03-29 21:56:45 [http-nio-8084-exec-10] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 802 ms
+2026-03-29 21:56:45 [http-nio-8084-exec-9] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:56:45 [http-nio-8084-exec-9] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 233 ms
+2026-03-29 21:56:45 [http-nio-8084-exec-4] INFO  c.m.c.o.service.WorkerService - Travail #11 termine avec succes
+2026-03-29 21:56:45 [http-nio-8084-exec-4] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 573 ms
+2026-03-29 21:56:45 [http-nio-8084-exec-7] INFO  c.m.c.o.service.WorkerService - Travail #11 termine avec succes
+2026-03-29 21:56:45 [http-nio-8084-exec-7] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 535 ms
+2026-03-29 21:56:45 [http-nio-8084-exec-3] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:56:45 [http-nio-8084-exec-3] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 534 ms
+2026-03-29 21:56:45 [http-nio-8084-exec-8] INFO  c.m.c.o.service.WorkerService - Travail #12 termine avec succes
+2026-03-29 21:56:45 [http-nio-8084-exec-8] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 349 ms
+2026-03-29 21:56:45 [http-nio-8084-exec-9] INFO  c.m.c.o.service.WorkerService - Travail #12 termine avec succes
+2026-03-29 21:56:45 [http-nio-8084-exec-9] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 235 ms
+2026-03-29 21:56:45 [http-nio-8084-exec-1] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:56:45 [http-nio-8084-exec-1] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 417 ms
+2026-03-29 21:56:45 [http-nio-8084-exec-2] INFO  c.m.c.o.service.WorkerService - Travail #13 termine avec succes
+2026-03-29 21:56:45 [http-nio-8084-exec-2] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 770 ms
+2026-03-29 21:56:46 [http-nio-8084-exec-6] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:56:46 [http-nio-8084-exec-6] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 400 ms
+2026-03-29 21:56:46 [http-nio-8084-exec-3] INFO  c.m.c.o.service.WorkerService - Travail #14 termine avec succes
+2026-03-29 21:56:46 [http-nio-8084-exec-3] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 535 ms
+2026-03-29 21:56:46 [http-nio-8084-exec-1] INFO  c.m.c.o.service.WorkerService - Travail #14 termine avec succes
+2026-03-29 21:56:46 [http-nio-8084-exec-1] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 419 ms
+2026-03-29 21:56:46 [http-nio-8084-exec-10] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:56:46 [http-nio-8084-exec-10] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 239 ms
+2026-03-29 21:56:46 [http-nio-8084-exec-4] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:56:46 [http-nio-8084-exec-4] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 280 ms
+2026-03-29 21:56:46 [http-nio-8084-exec-6] INFO  c.m.c.o.service.WorkerService - Travail #16 termine avec succes
+2026-03-29 21:56:46 [http-nio-8084-exec-6] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 404 ms
+2026-03-29 21:56:46 [http-nio-8084-exec-10] INFO  c.m.c.o.service.WorkerService - Travail #16 termine avec succes
+2026-03-29 21:56:46 [http-nio-8084-exec-10] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 243 ms
+2026-03-29 21:56:46 [http-nio-8084-exec-7] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:56:46 [http-nio-8084-exec-7] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 677 ms
+2026-03-29 21:56:46 [http-nio-8084-exec-4] INFO  c.m.c.o.service.WorkerService - Travail #17 termine avec succes
+2026-03-29 21:56:46 [http-nio-8084-exec-4] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 283 ms
+2026-03-29 21:56:46 [http-nio-8084-exec-8] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:56:46 [http-nio-8084-exec-8] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 416 ms
+2026-03-29 21:56:46 [http-nio-8084-exec-9] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:56:46 [http-nio-8084-exec-9] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 451 ms
+2026-03-29 21:56:47 [http-nio-8084-exec-8] INFO  c.m.c.o.service.WorkerService - Travail #19 termine avec succes
+2026-03-29 21:56:47 [http-nio-8084-exec-8] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 418 ms
+2026-03-29 21:56:47 [http-nio-8084-exec-2] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:56:47 [http-nio-8084-exec-2] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 764 ms
+2026-03-29 21:56:47 [http-nio-8084-exec-7] INFO  c.m.c.o.service.WorkerService - Travail #20 termine avec succes
+2026-03-29 21:56:47 [http-nio-8084-exec-7] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 679 ms
+2026-03-29 21:56:47 [http-nio-8084-exec-9] INFO  c.m.c.o.service.WorkerService - Travail #20 termine avec succes
+2026-03-29 21:56:47 [http-nio-8084-exec-9] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 453 ms
+2026-03-29 21:56:47 [http-nio-8084-exec-3] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:56:47 [http-nio-8084-exec-3] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 586 ms
+2026-03-29 21:56:47 [http-nio-8084-exec-1] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:56:47 [http-nio-8084-exec-1] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 348 ms
+2026-03-29 21:56:47 [http-nio-8084-exec-5] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:56:47 [http-nio-8084-exec-5] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 669 ms
+2026-03-29 21:56:47 [http-nio-8084-exec-6] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:56:47 [http-nio-8084-exec-6] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 794 ms
+2026-03-29 21:56:47 [http-nio-8084-exec-1] INFO  c.m.c.o.service.WorkerService - Travail #24 termine avec succes
+2026-03-29 21:56:47 [http-nio-8084-exec-1] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 350 ms
+2026-03-29 21:56:48 [http-nio-8084-exec-3] INFO  c.m.c.o.service.WorkerService - Travail #24 termine avec succes
+2026-03-29 21:56:48 [http-nio-8084-exec-3] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 587 ms
+2026-03-29 21:56:48 [http-nio-8084-exec-2] INFO  c.m.c.o.service.WorkerService - Travail #24 termine avec succes
+2026-03-29 21:56:48 [http-nio-8084-exec-2] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 765 ms
+2026-03-29 21:56:48 [http-nio-8084-exec-10] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:56:48 [http-nio-8084-exec-10] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 313 ms
+2026-03-29 21:56:48 [http-nio-8084-exec-4] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:56:48 [http-nio-8084-exec-4] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 695 ms
+2026-03-29 21:56:48 [http-nio-8084-exec-10] INFO  c.m.c.o.service.WorkerService - Travail #26 termine avec succes
+2026-03-29 21:56:48 [http-nio-8084-exec-10] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 314 ms
+2026-03-29 21:56:48 [http-nio-8084-exec-8] DEBUG c.m.c.o.controller.ProcessController - Appel de l'endpoint /start
+2026-03-29 21:56:48 [http-nio-8084-exec-8] DEBUG c.m.c.o.service.WorkerService - Simulation d'un travail pendant 621 ms
+2026-03-29 21:56:48 [http-nio-8084-exec-5] INFO  c.m.c.o.service.WorkerService - Travail #27 termine avec succes
+2026-03-29 21:56:48 [http-nio-8084-exec-5] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 670 ms
+2026-03-29 21:56:48 [http-nio-8084-exec-6] INFO  c.m.c.o.service.WorkerService - Travail #27 termine avec succes
+2026-03-29 21:56:48 [http-nio-8084-exec-6] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 795 ms
+2026-03-29 21:56:48 [http-nio-8084-exec-4] INFO  c.m.c.o.service.WorkerService - Travail #27 termine avec succes
+2026-03-29 21:56:48 [http-nio-8084-exec-4] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 698 ms
+2026-03-29 21:56:49 [http-nio-8084-exec-8] INFO  c.m.c.o.service.WorkerService - Travail #27 termine avec succes
+2026-03-29 21:56:49 [http-nio-8084-exec-8] INFO  c.m.c.o.controller.ProcessController - Traitement termine en 623 ms
+2026-03-29 21:58:46 [main] INFO  c.m.c.o.ObservabilityLabApplication - Starting ObservabilityLabApplication using Java 17.0.18 with PID 16428 (C:\Users\PC\Downloads\observability-lab\observability-lab\target\classes started by Hafsa in C:\Users\PC\Downloads\observability-lab)
+2026-03-29 21:58:46 [main] DEBUG c.m.c.o.ObservabilityLabApplication - Running with Spring Boot v3.2.5, Spring v6.1.6
+2026-03-29 21:58:46 [main] INFO  c.m.c.o.ObservabilityLabApplication - No active profile set, falling back to 1 default profile: "default"
+2026-03-29 21:58:48 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8084 (http)
+2026-03-29 21:58:48 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-03-29 21:58:48 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-03-29 21:58:48 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-03-29 21:58:48 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1899 ms
+2026-03-29 21:58:48 [main] INFO  c.m.c.o.service.WorkerService - Initialisation des metriques personnalisees
+2026-03-29 21:58:49 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint(s) beneath base path '/actuator'
+2026-03-29 21:58:49 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8084 (http) with context path ''
+2026-03-29 21:58:49 [main] INFO  c.m.c.o.ObservabilityLabApplication - Started ObservabilityLabApplication in 3.623 seconds (process running for 4.242)
+2026-03-29 21:58:51 [http-nio-8084-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-29 21:58:51 [http-nio-8084-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-03-29 21:58:51 [http-nio-8084-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 0 ms
